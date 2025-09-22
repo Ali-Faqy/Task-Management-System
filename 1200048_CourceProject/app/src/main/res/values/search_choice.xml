@@ -1,0 +1,7 @@
+<resources>
+    <string-array name="task_items">
+        <item>Task Title</item>
+        <item>Description</item>
+        <item>Slot Day</item>
+    </string-array>
+</resources>
